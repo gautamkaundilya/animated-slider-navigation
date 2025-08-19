@@ -89,3 +89,43 @@ track?.addEventListener('dragstart', e=>e.preventDefault());
 
 // fonts may load later
 document.fonts?.ready?.then(moveIndicator);
+
+/* ================= THEME LOGIC ================= */
+const themeToggle = $('#themeToggle');
+const root = document.documentElement;
+
+function getSystemPreference(){
+  return window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+}
+
+function applyTheme(t){
+  root.setAttribute('data-theme', t);
+  // button icon/text
+  if(themeToggle){
+    themeToggle.textContent = t === 'light' ? '☀️' : '🌙';
+    themeToggle.setAttribute('aria-pressed', t === 'dark' ? 'true' : 'false');
+  }
+}
+
+function initTheme(){
+  const saved = localStorage.getItem('theme');
+  const initial = saved || getSystemPreference() || 'dark';
+  applyTheme(initial);
+}
+
+themeToggle?.addEventListener('click', ()=>{
+  const current = root.getAttribute('data-theme') || 'dark';
+  const next = current === 'dark' ? 'light' : 'dark';
+  applyTheme(next);
+  localStorage.setItem('theme', next);
+});
+
+// react to system changes too
+window.matchMedia?.('(prefers-color-scheme: light)').addEventListener?.('change', e=>{
+  const saved = localStorage.getItem('theme');
+  if(!saved){ // only auto-switch if user hasn't chosen
+    applyTheme(e.matches ? 'light' : 'dark');
+  }
+});
+
+initTheme();
