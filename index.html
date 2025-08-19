@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Animated Slider + Navigation</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="brand">AS<span>Nav</span></div>
+
+        <nav class="nav" aria-label="Primary">
+            <button class="nav-link is-active" data-slide="0">Home</button>
+            <button class="nav-link" data-slide="1">Services</button>
+            <button class="nav-link" data-slide="2">Projects</button>
+            <button class="nav-link" data-slide="3">Contact</button>
+            <span class="nav-indicator" aria-hidden="true"></span>
+        </nav>
+    </header>
+
+    <main>
+        <!-- NEW WRAPPER -->
+        <div class="slider-wrap">
+            <button class="ctrl prev" aria-label="Previous slide">⟨</button>
+
+            <!-- slider is now only the viewport -->
+            <section class="slider" aria-roledescription="carousel" aria-label="Featured slides">
+                <div class="track" id="track">
+                    <!-- Slide 1 -->
+                    <article class="slide" aria-label="Home">
+                        <div class="slide-inner gradient g1">
+                            <h1>Welcome 👋</h1>
+                            <p>Animated navigation + swipeable slider. Fully responsive.</p>
+                            <ul class="features">
+                                <li>Click nav to jump</li>
+                                <li>Drag / swipe</li>
+                                <li>Keyboard ← →</li>
+                                <li>Auto indicator</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Slide 2 -->
+                    <article class="slide" aria-label="Services">
+                        <div class="slide-inner gradient g2">
+                            <h1>Services</h1>
+                            <p>Clean motion, reduced-motion friendly, accessible labels.</p>
+                            <div class="cards">
+                                <div class="card">
+                                    <h3>UI/UX</h3>
+                                    <p>Pixel-perfect layouts.</p>
+                                </div>
+                                <div class="card">
+                                    <h3>Frontend</h3>
+                                    <p>Modern, fast, reliable.</p>
+                                </div>
+                                <div class="card">
+                                    <h3>Integrations</h3>
+                                    <p>APIs, auth, storage.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Slide 3 -->
+                    <article class="slide" aria-label="Projects">
+                        <div class="slide-inner gradient g3">
+                            <h1>Projects</h1>
+                            <ol class="projects-list">
+                                <li>
+                                    <a href="https://parallexscrolling-gautam.netlify.app/" target="_blank"
+                                        rel="noopener">
+                                        Parallax Site
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://onlyinfluencer.netlify.app/" target="_blank" rel="noopener">
+                                        OnlyInfluencer
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://all-in-one-subscription.netlify.app/" target="_blank"
+                                        rel="noopener">
+                                        responsive pricing table
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://personal-porfolio-website-gk.netlify.app/" target="_blank"
+                                        rel="noopener">
+                                        Portfolio
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://responsive-landing-page-airpods-gauta.netlify.app/" target="_blank"
+                                        rel="noopener">
+                                        Responsive Landing Page Airpods
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://image-gallery-app-by-gautam.netlify.app/" target="_blank"
+                                        rel="noopener">
+                                        Image Gallery
+                                    </a>
+                                </li>
+                            </ol>
+                        </div>
+                    </article>
+
+                    <!-- Slide 4 -->
+                    <article class="slide" aria-label="Contact">
+                        <div class="slide-inner gradient g4">
+                            <h1>Contact</h1>
+                            <p>Meet Software Developer</p>
+
+                            <div class="contact-grid">
+                                <img class="contact-avatar" src="image-1.jpeg" alt="Gautam Kaundilya profile photo" />
+                                <div class="contact-meta">
+                                    <h2>Gautam Kaundilya</h2>
+
+                                    <div class="contact-details">
+                                        <p><strong>WhatsApp:</strong> <a href="tel:+917700891004">+91 7700891004</a></p>
+                                        <p><strong>Email:</strong> <a
+                                                href="mailto:gautamkaundilya11may@gmail.com">gautamkaundilya11may@gmail.com</a>
+                                        </p>
+                                        <p><strong>LinkedIn:</strong> <a target="_blank" rel="noopener"
+                                                href="https://www.linkedin.com/in/gautam-kaundilya-18844025a/">/in/gautam-kaundilya-18844025a/</a>
+                                        </p>
+                                        <p><strong>Instagram:</strong> <a target="_blank" rel="noopener"
+                                                href="https://www.instagram.com/gautam__.kaundilya">@gautam__.kaundilya</a>
+                                        </p>
+                                    </div>
+
+                                    <div class="contact-actions">
+                                        <a class="icon-btn" target="_blank" rel="noopener"
+                                            href="https://wa.me/917700891004?text=Hi%20Gautam%2C%20I%20saw%20your%20site%20and%20want%20a%20parallax%20website.">WhatsApp</a>
+                                        <a class="icon-btn" target="_blank" rel="noopener"
+                                            href="https://ig.me/m/gautam__.kaundilya?text=Hi%20Gautam%2C%20awesome%20work!">Instagram</a>
+                                        <a class="icon-btn" target="_blank" rel="noopener"
+                                            href="https://www.linkedin.com/in/gautam-kaundilya-18844025a/">LinkedIn</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Dots -->
+                <div class="dots" role="tablist" aria-label="Slide dots">
+                    <button class="dot is-active" role="tab" aria-selected="true" data-slide="0"></button>
+                    <button class="dot" role="tab" aria-selected="false" data-slide="1"></button>
+                    <button class="dot" role="tab" aria-selected="false" data-slide="2"></button>
+                    <button class="dot" role="tab" aria-selected="false" data-slide="3"></button>
+                </div>
+            </section>
+
+            <button class="ctrl next" aria-label="Next slide">⟩</button>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2025 Animated Slider Nav • Built with ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
